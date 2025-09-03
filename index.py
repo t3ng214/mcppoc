@@ -1,6 +1,7 @@
 from typing import Any
 import httpx
 from fastmcp import FastMCP
+import json
 
 # Initialize FastMCP server with HTTP configuration
 mcp = FastMCP("weather")

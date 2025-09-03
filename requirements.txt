@@ -1,0 +1,5 @@
+fastmcp>=2.11.3
+httpx>=0.28.1
+mcp[cli]>=1.13.0
+starlette>=0.47.2
+uvicorn>=0.35.0
