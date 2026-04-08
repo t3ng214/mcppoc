@@ -1,8 +1,6 @@
 #!/bin/bash
 set -ex
 
-source .venv/bin/activate
-
-python index.py
+python mcp_env_server.py
 
 
